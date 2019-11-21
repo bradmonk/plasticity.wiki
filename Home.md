@@ -1,2 +1,2 @@
-## Documentation Wiki
-Documentation for this project ('plasticity') can be found at: <a href="http://bradleymonk.com/Placticity" target="_blank"> bradleymonk.com/Placticity </a>
+## Plasticity Wiki
+Further documentation for this project can be found on <a href="http://bradleymonk.com/Placticity" target="_blank">the author's homepage</a>.
